@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>empanadas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <style>
+        /* Custom styles */
+        .navbar, footer {
+            background-color: #343a40;
+        }
+        .navbar-brand, .nav-link, footer p {
+            color: #fff !important;
+        }
+        .recipe-header {
+            text-align: center;
+            background-color: #a4d4ae;
+            color: #333;
+            padding: 60px 0;
+        }
+        .ingredients, .procedure {
+            margin: 30px 0;
+            background-color: #eef5eb;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .ingredients h3, .procedure h3 {
+            font-size: 1.5rem;
+            color: #333;
+        }
+        footer {
+            padding: 20px;
+            color: #fff;
+        }
+        .footer-links, .social-icons {
+            color: #ffffff !important;
+            text-decoration: none;
+        }
+        .footer-links li {
+            list-style: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">Kitchen Secrets</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../homepage.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact us</a>
+                </li>
+            </ul>
+            <!-- Search Box -->
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search recipes" aria-label="Search">
+                <button class="btn btn-outline-light" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<section class="recipe-header">
+    <div class="container">
+        <h1 class="text-dark">Empanadas</h1>
+    </div>
+</section>
+
+
+
+<div class="container my-4">
+    <div class="row" style="background-image: url('../images/empanadas.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 70px; border-radius: 8px;">
+        <div class="col-md-6">
+            <div class="ingredients text-white p-3" style="background-color: rgba(0, 0, 0, 0.6); border-radius: 8px;">
+                <h3 class="text-white">Ingredients:</h3>
+                <ul>
+                    <li>2 cups all-purpose flour</li>
+                    <li>1/2 cup unsalted butter, chilled and cubed</li>
+                    <li>1/4 cup cold water</li>
+                    <li>1/4 teaspoon salt</li>
+                    <li>1/2 lb ground beef (or chicken, or pork)</li>
+                    <li>1/2 onion, chopped</li>
+                    <li>1/4 cup green olives, chopped</li>
+                    <li>1/4 cup raisins (optional)</li>
+                    <li>1 hard-boiled egg, chopped</li>
+                    <li>1/2 teaspoon ground cumin</li>
+                    <li>Salt and pepper to taste</li>
+                    <li>1 egg, beaten (for brushing)</li>
+                    <li>Oil for frying</li>
+                </ul>
+            </div>
+        </div>
+        
+       <div class="col-md-6">
+        <div class="procedure text-white p-3" style="background-color: rgba(0, 0, 0, 0.6); border-radius: 8px;">
+            <h3 class="text-white">Procedure:</h3>
+            <ol>
+                <li>In a food processor, combine flour, butter, and salt. Pulse until the mixture resembles coarse crumbs.</li>
+                <li>Gradually add cold water and pulse until the dough comes together. Form the dough into a disk, wrap it in plastic, and refrigerate for 30 minutes.</li>
+                <li>In a pan, cook the ground meat with onions until browned. Add olives, raisins (if using), hard-boiled egg, cumin, salt, and pepper. Stir well and remove from heat.</li>
+                <li>Preheat oil in a frying pan over medium heat.</li>
+                <li>Roll out the dough on a floured surface and cut into circles (about 4 inches in diameter).</li>
+                <li>Place a spoonful of the filling in the center of each circle, fold the dough over, and seal the edges by pressing with a fork.</li>
+                <li>Brush the empanadas with the beaten egg and fry in hot oil until golden brown and crispy, about 3-4 minutes on each side.</li>
+                <li>Drain on paper towels and serve hot.</li>
+            </ol>
+        </div>
+    </div>
+</div>
+</div
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col">
+                <h3>Kitchen Secrets</h3>
+                <ul>
+                <li><a href="#">Home </a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Get Help</h4>
+                <ul>
+                <li><a href="#">KitchenSecrets@gmail.com</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Address</h4>
+                <ul>
+                <li><a href="#">123-456 Araneta Street, Bacolod City</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Follow us</h4>
+                <div class="social-link">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <p>&copy; 2024 Kitchen Secrets. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

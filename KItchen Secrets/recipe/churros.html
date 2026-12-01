@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Churros</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <style>
+        /* Custom styles */
+        .navbar, footer {
+            background-color: #343a40;
+        }
+        .navbar-brand, .nav-link, footer p {
+            color: #fff !important;
+        }
+        .recipe-header {
+            text-align: center;
+            background-color: #a4d4ae;
+            color: #333;
+            padding: 60px 0;
+        }
+        .ingredients, .procedure {
+            margin: 30px 0;
+            background-color: #eef5eb;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .ingredients h3, .procedure h3 {
+            font-size: 1.5rem;
+            color: #333;
+        }
+        footer {
+            padding: 20px;
+            color: #fff;
+        }
+        .footer-links, .social-icons {
+            color: #ffffff !important;
+            text-decoration: none;
+        }
+        .footer-links li {
+            list-style: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">Kitchen Secrets</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../homepage.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact us</a>
+                </li>
+            </ul>
+            <!-- Search Box -->
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search recipes" aria-label="Search">
+                <button class="btn btn-outline-light" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<section class="recipe-header">
+    <div class="container">
+        <h1 class="text-dark">Churros con Chocolate</h1>
+    </div>
+</section>
+
+
+
+<div class="container my-4">
+    <div class="row" style="background-image: url('../images/churros.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 70px; border-radius: 8px;">
+        <div class="col-md-6">
+            <div class="ingredients text-white p-3" style="background-color: rgba(0, 0, 0, 0.6); border-radius: 8px;">
+                <h3 class="text-white">Ingredients:</h3>
+                <ul>
+                    <li>1 cup water</li>
+                    <li>2 tablespoons sugar</li>
+                    <li>1/2 teaspoon salt</li>
+                    <li>1 cup all-purpose flour</li>
+                    <li>1/4 cup unsalted butter</li>
+                    <li>2 large eggs</li>
+                    <li>1/4 teaspoon vanilla extract</li>
+                    <li>1/4 cup sugar (for coating)</li>
+                    <li>1/2 teaspoon ground cinnamon (for coating)</li>
+                    <li>2 cups vegetable oil (for frying)</li>
+                    <li>1/2 cup dark chocolate, chopped</li>
+                    <li>1/2 cup heavy cream</li>
+                </ul>
+            </div>
+        </div>
+        
+       <div class="col-md-6">
+        <div class="procedure text-white p-3" style="background-color: rgba(0, 0, 0, 0.6); border-radius: 8px;">
+            <h3 class="text-white">Procedure:</h3>
+            <ol>
+                <li>In a saucepan, bring water, sugar, and salt to a boil. Add butter and stir until melted.</li>
+                <li>Remove from heat and gradually add flour, stirring to combine.</li>
+                <li>Return the pan to low heat and stir for 2 minutes to form a dough.</li>
+                <li>Let the dough cool slightly, then add eggs one at a time, mixing well after each addition. Stir in vanilla extract.</li>
+                <li>Heat oil in a frying pan over medium heat.</li>
+                <li>Transfer the dough to a pastry bag fitted with a star tip. Pipe the dough into long strips and fry until golden brown (about 2-3 minutes). Drain on paper towels.</li>
+                <li>Mix sugar and cinnamon in a shallow dish, then coat the churros in the sugar mixture.</li>
+                <li>For the chocolate sauce, melt chocolate and cream in a small saucepan over low heat, stirring until smooth.</li>
+                <li>Serve the churros with the chocolate sauce for dipping.</li>
+            </ol>
+        </div>
+    </div>
+</div>
+</div
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col">
+                <h3>Kitchen Secrets</h3>
+                <ul>
+                <li><a href="#">Home </a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Get Help</h4>
+                <ul>
+                <li><a href="#">KitchenSecrets@gmail.com</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Address</h4>
+                <ul>
+                <li><a href="#">123-456 Araneta Street, Bacolod City</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Follow us</h4>
+                <div class="social-link">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <p>&copy; 2024 Kitchen Secrets. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

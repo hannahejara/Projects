@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pisto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <style>
+        /* Custom styles */
+        .navbar, footer {
+            background-color: #343a40;
+        }
+        .navbar-brand, .nav-link, footer p {
+            color: #fff !important;
+        }
+        .recipe-header {
+            text-align: center;
+            background-color: #a4d4ae;
+            color: #333;
+            padding: 60px 0;
+        }
+        .ingredients, .procedure {
+            margin: 30px 0;
+            background-color: #eef5eb;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .ingredients h3, .procedure h3 {
+            font-size: 1.5rem;
+            color: #333;
+        }
+        footer {
+            padding: 20px;
+            color: #fff;
+        }
+        .footer-links, .social-icons {
+            color: #ffffff !important;
+            text-decoration: none;
+        }
+        .footer-links li {
+            list-style: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">Kitchen Secrets</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../homepage.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact us</a>
+                </li>
+            </ul>
+            <!-- Search Box -->
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search recipes" aria-label="Search">
+                <button class="btn btn-outline-light" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<section class="recipe-header">
+    <div class="container">
+        <h1 class="text-dark">Pisto</h1>
+    </div>
+</section>
+
+
+
+<div class="container my-4">
+    <div class="row" style="background-image: url('../images/pisto.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 70px; border-radius: 8px;">
+        <div class="col-md-6">
+            <div class="ingredients text-white p-3" style="background-color: rgba(0, 0, 0, 0.6); border-radius: 8px;">
+                <h3 class="text-white">Ingredients:</h3>
+                <ul>
+                    <li>1 tablespoon olive oil</li>
+                    <li>1 onion, chopped</li>
+                    <li>1 bell pepper, chopped</li>
+                    <li>2 cloves garlic, minced</li>
+                    <li>2 medium zucchini, chopped</li>
+                    <li>2 tomatoes, chopped</li>
+                    <li>1/2 teaspoon paprika</li>
+                    <li>Salt and pepper to taste</li>
+                    <li>1 egg (optional, for topping)</li>
+                    <li>Fresh parsley (for garnish)</li>
+                </ul>
+            </div>
+        </div>
+        
+       <div class="col-md-6">
+        <div class="procedure text-white p-3" style="background-color: rgba(0, 0, 0, 0.6); border-radius: 8px;">
+            <h3 class="text-white">Procedure:</h3>
+            <ol>
+                <li>Heat olive oil in a large pan over medium heat.</li>
+                <li>Add the onion, bell pepper, and garlic, and cook until softened, about 5-6 minutes.</li>
+                <li>Add zucchini and cook until tender, about 8-10 minutes.</li>
+                <li>Stir in the tomatoes and paprika, and cook until the tomatoes break down, about 10 minutes.</li>
+                <li>Season with salt and pepper to taste.</li>
+                <li>If desired, fry an egg and place it on top of the pisto before serving.</li>
+                <li>Garnish with fresh parsley and serve with crusty bread.</li>
+            </ol>
+        </div>
+    </div>
+</div>
+</div
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col">
+                <h3>Kitchen Secrets</h3>
+                <ul>
+                <li><a href="#">Home </a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Get Help</h4>
+                <ul>
+                <li><a href="#">KitchenSecrets@gmail.com</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Address</h4>
+                <ul>
+                <li><a href="#">123-456 Araneta Street, Bacolod City</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Follow us</h4>
+                <div class="social-link">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <p>&copy; 2024 Kitchen Secrets. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
