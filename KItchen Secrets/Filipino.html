@@ -1,219 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chicken Adobo Recipe</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
-    <link rel="stylesheet" href="css/filipino.css">
-    <link rel="stylesheet" href="css/global.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filipino Recipes | Kitchen Secrets</title>
+  <meta name="description" content="Discover authentic Filipino recipes that celebrate the unique flavors and traditions of the Philippines.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
 <body>
-
-    <nav class="navbar navbar-expand-lg navbar-dark">
-        <div class="container">
-            <a class="navbar-brand" href="#">Kitchen Secrets</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="homepage.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">About us</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Contact us</a>
-                    </li>
-                </ul>
-                <!-- Search Box -->
-                <form class="d-flex" role="search">
-                    <input class="form-control me-2" type="search" placeholder="Search recipes" aria-label="Search">
-                    <button class="btn btn-outline-light" type="submit">Search</button>
-                </form>
-            </div>
-        </div>
-    </nav>
-
-
-<section class="carousel-section" ">
-    <div id="recipeCarousel" class="carousel slide" data-ride="carousel" style="border-radius: 15px">
-        <div class="carousel-inner">
-            <div class="carousel-item active">
-                <img src="images/chicken-adobo.jpg" class="d-block w-100"  alt="Chicken Adobo">
-            </div>
-            <div class="carousel-item">
-                <img src="images/bulalo.jpg" class="d-block w-100" alt="Beef Bulalo">
-            </div>
-            <div class="carousel-item">
-                <img src="images/shanghai.png" class="d-block w-100" alt="Lumpiang Shanghai">
-            </div>
-        </div>
-
-        <ol class="carousel-indicators" style="bottom: -30px;">
-            <li data-target="#recipeCarousel" data-slide-to="0" class="active"></li>
-            <li data-target="#recipeCarousel" data-slide-to="1"></li>
-            <li data-target="#recipeCarousel" data-slide-to="2"></li>
-        </ol>
-
-        <a class="carousel-control-prev" href="#recipeCarousel" role="button" data-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="sr-only">Previous</span>
-        </a>
-        <a class="carousel-control-next" href="#recipeCarousel" role="button" data-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="sr-only">Next</span>
-        </a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">Kitchen Secrets</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><i class="fa-solid fa-bars"></i></button>
+    <div class="nav-menu" id="nav-menu">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#cuisines" aria-current="page">Cuisines</a></li>
+        <li><a href="recipes.html">All recipes</a></li>
+        <li><a href="index.html#about">About</a></li>
+      </ul>
+      <form class="nav-search" action="recipes.html" role="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" name="q" placeholder="Search recipes" aria-label="Search recipes">
+      </form>
     </div>
+  </div>
+</header>
+
+<main>
+<section class="page-hero" style="--hero-img: url('images/filipino.jpg')">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <a href="index.html#cuisines">Cuisines</a> <span>/</span> Filipino</nav>
+    <h1>Explore the Rich Flavors of <em>Filipino Cuisine</em></h1>
+    <p class="lead">Discover authentic Filipino recipes that celebrate the unique flavors and traditions of the Philippines.</p>
+  </div>
 </section>
 
-<section class="hero text-left">
-    <div class="container p-5">
-        <h1>Explore the Rich Flavors of <span class="highlight">Filipino Cuisine</span></h1>
-        <p>Discover authentic Filipino recipes that celebrate the unique flavors and traditions of the Philippines.</p>
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Popular Filipino recipes</h2>
+      <p class="muted">9 recipes, each one packed with authentic flavor.</p>
     </div>
+    <div class="grid grid-3"><a class="recipe-card" href="recipe/adobo.html" data-cuisine="Filipino" data-search="chicken adobo chicken adobo a classic filipino dish made with soy sauce, vinegar, garlic, and spices. filipino">
+  <div class="thumb"><img src="images/chicken-adobo.jpg" alt="Chicken Adobo" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Chicken Adobo</h3>
+    <p>A classic Filipino dish made with soy sauce, vinegar, garlic, and spices.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/bulalo.html" data-cuisine="Filipino" data-search="beef bulalo beef bulalo a hearty beef bone marrow soup, often served with vegetables and potatoes. filipino">
+  <div class="thumb"><img src="images/bulalo.jpg" alt="Beef Bulalo" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Beef Bulalo</h3>
+    <p>A hearty beef bone marrow soup, often served with vegetables and potatoes.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/bicol.html" data-cuisine="Filipino" data-search="bicol express bicol express a spicy dish made with pork and coconut milk, known for its bold flavors. filipino">
+  <div class="thumb"><img src="images/bicol.jpg" alt="Bicol Express" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Bicol Express</h3>
+    <p>A spicy dish made with pork and coconut milk, known for its bold flavors.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/sinigang.html" data-cuisine="Filipino" data-search="sinigang na hipon sinigang na hipon a sour shrimp soup made with tamarind, tomatoes, and assorted vegetables. filipino">
+  <div class="thumb"><img src="images/sinigang.jpg" alt="Sinigang na Hipon" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Sinigang na Hipon</h3>
+    <p>A sour shrimp soup made with tamarind, tomatoes, and assorted vegetables.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/kare-kare.html" data-cuisine="Filipino" data-search="kare-kare kare-kare a creamy peanut-based stew with oxtail, tripe, and vegetables. filipino">
+  <div class="thumb"><img src="images/kare-kare.png" alt="Kare-Kare" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Kare-Kare</h3>
+    <p>A creamy peanut-based stew with oxtail, tripe, and vegetables.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/shanghai.html" data-cuisine="Filipino" data-search="lumpiang shanghai lumpiang shanghai a popular spring roll filled with ground pork and spices. filipino">
+  <div class="thumb"><img src="images/shanghai.png" alt="Lumpiang Shanghai" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Lumpiang Shanghai</h3>
+    <p>A popular spring roll filled with ground pork and spices.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/tinola.html" data-cuisine="Filipino" data-search="tinolang manok tinolang manok a comforting chicken soup with ginger and green papaya. filipino">
+  <div class="thumb"><img src="images/tinola.jpg" alt="Tinolang Manok" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Tinolang Manok</h3>
+    <p>A comforting chicken soup with ginger and green papaya.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/pancit.html" data-cuisine="Filipino" data-search="pancit pancit a stir-fried noodle dish mixed with vegetables and meat. filipino">
+  <div class="thumb"><img src="images/pancit.jpg" alt="Pancit" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Pancit</h3>
+    <p>A stir-fried noodle dish mixed with vegetables and meat.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/giniling.html" data-cuisine="Filipino" data-search="pork giniling pork giniling a ground pork stew with vegetables, often served with rice. filipino">
+  <div class="thumb"><img src="images/giniling.jpg" alt="Pork Giniling" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Pork Giniling</h3>
+    <p>A ground pork stew with vegetables, often served with rice.</p>
+  </div>
+</a></div>
+  </div>
 </section>
 
-<section class="cuisine-section text-center">
-    <div class="container p-5">
-        <h2>Popular Filipino Recipes</h2>
-        <p>Try some of the most beloved dishes in Filipino cuisine, each one packed with authentic flavors.</p>
-        <div class="row">
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/adobo.png" class="card-img-top rounded-circle" alt="Chicken Adobo">
-                    <div class="card-body">
-                        <h5 class="card-title">Chicken Adobo</h5>
-                        <p class="card-text">A classic Filipino dish made with soy sauce, vinegar, garlic, and spices.</p>
-                        <a href="recipe/adobo.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/bulalo.jpg" class="card-img-top rounded-circle" alt="Beef Bulalo">
-                    <div class="card-body">
-                        <h5 class="card-title">Beef Bulalo</h5>
-                        <p class="card-text">A hearty beef bone marrow soup, often served with vegetables and potatoes.</p>
-                        <a href="recipe/bulalo.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/bicol.jpg" class="card-img-top rounded-circle" alt="Bicol Express">
-                    <div class="card-body">
-                        <h5 class="card-title">Bicol Express</h5>
-                        <p class="card-text">A spicy dish made with pork and coconut milk, known for its bold flavors.</p>
-                        <a href="recipe/bicol.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/sinigang.jpg" class="card-img-top rounded-circle" alt="Sinigang na Hipon">
-                    <div class="card-body">
-                        <h5 class="card-title">Sinigang na Hipon</h5>
-                        <p class="card-text">A sour shrimp soup made with tamarind, tomatoes, and assorted vegetables.</p>
-                        <a href="recipe/sinigang.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/kare-kare.png" class="card-img-top rounded-circle" alt="Kare-Kare">
-                    <div class="card-body">
-                        <h5 class="card-title">Kare-Kare</h5>
-                        <p class="card-text">A creamy peanut-based stew with oxtail, tripe, and vegetables.</p>
-                        <a href="recipe/kare-kare.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/shanghai.png" class="card-img-top rounded-circle" alt="Lumpiang Shanghai">
-                    <div class="card-body">
-                        <h5 class="card-title">Lumpiang Shanghai</h5>
-                        <p class="card-text">A popular spring roll filled with ground pork and spices.</p>
-                        <a href="recipe/shanghai.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/tinola.jpg" class="card-img-top rounded-circle" alt="Tinolang Manok">
-                    <div class="card-body">
-                        <h5 class="card-title">Tinolang Manok</h5>
-                        <p class="card-text">A comforting chicken soup with ginger and green papaya.</p>
-                        <a href="recipe/tinola.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/pancit.jpg" class="card-img-top rounded-circle" alt="Pancit">
-                    <div class="card-body">
-                        <h5 class="card-title">Pancit</h5>
-                        <p class="card-text">A stir-fried noodle dish mixed with vegetables and meat.</p>
-                        <a href="recipe/pancit.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/giniling.jpg" class="card-img-top rounded-circle" alt="Pork Giniling">
-                    <div class="card-body">
-                        <h5 class="card-title">Pork Giniling</h5>
-                        <p class="card-text">A ground pork stew with vegetables, often served with rice.</p>
-                        <a href="recipe/giniling.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+<section class="section section-tint">
+  <div class="container center">
+    <h2>Explore other cuisines</h2>
+    <div class="chips"><a class="chip" href="Korean.html">Korean</a><a class="chip" href="Japanese.html">Japanese</a><a class="chip" href="Chinese.html">Chinese</a><a class="chip" href="Italian.html">Italian</a><a class="chip" href="Spanish.html">Spanish</a></div>
+  </div>
 </section>
-
-<footer class="footer">
-    <div class="container">
-        <div class="row">
-            <div class="footer-col">
-                <h3>Kitchen Secrets</h3>
-                <ul>
-                <li><a href="#">Home </a></li>
-                <li><a href="#">About us</a></li>
-                <li><a href="#">Contact us</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Get Help</h4>
-                <ul>
-                <li><a href="#">KitchenSecrets@gmail.com</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Contact Address</h4>
-                <ul>
-                <li><a href="#">123-456 Araneta Street, Bacolod City</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Follow us</h4>
-                <div class="social-link">
-                    <a href="https://www.facebook.com/share/3Vi8GuPYWoBFoZxi/?mibextid=LQQJ4d" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                    <a href="https://www.instagram.com/ksformula?igsh=MWNzeW1mYTNoZnBkaA%3D%3D&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                </div>
-            </div>
-        </div>
-        <p class="text-dark">&copy; 2024 Kitchen Secrets. All rights reserved.</p>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html">Kitchen Secrets</a>
+      <p class="muted">Cook smart, taste great.</p>
+      <div class="socials">
+        <a href="https://www.facebook.com/share/3Vi8GuPYWoBFoZxi/?mibextid=LQQJ4d" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/ksformula?igsh=MWNzeW1mYTNoZnBkaA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
     </div>
+    <div>
+      <h4>Cuisines</h4>
+      <ul><li><a href="Filipino.html">Filipino</a></li><li><a href="Korean.html">Korean</a></li><li><a href="Japanese.html">Japanese</a></li><li><a href="Chinese.html">Chinese</a></li><li><a href="Italian.html">Italian</a></li><li><a href="Spanish.html">Spanish</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">All recipes</a></li>
+        <li><a href="index.html#about">About us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:KitchenSecrets@gmail.com"><i class="fa-regular fa-envelope"></i> KitchenSecrets@gmail.com</a></li>
+        <li><span><i class="fa-solid fa-location-dot"></i> 123-456 Araneta Street, Bacolod City</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">&copy; 2026 Kitchen Secrets. All rights reserved.</div>
 </footer>
-
-
-<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>

@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Recipes | Kitchen Secrets</title>
+  <meta name="description" content="Browse and search every Kitchen Secrets recipe.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">Kitchen Secrets</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><i class="fa-solid fa-bars"></i></button>
+    <div class="nav-menu" id="nav-menu">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#cuisines">Cuisines</a></li>
+        <li><a href="recipes.html" aria-current="page">All recipes</a></li>
+        <li><a href="index.html#about">About</a></li>
+      </ul>
+      <form class="nav-search" action="recipes.html" role="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" name="q" placeholder="Search recipes" aria-label="Search recipes">
+      </form>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="page-hero plain">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> All recipes</nav>
+    <h1>All recipes</h1>
+    <p class="lead">Search by dish, ingredient-style keyword or cuisine.</p>
+    <div class="filter-bar">
+      <label class="hero-search slim">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input id="recipe-search" type="search" placeholder="Search 54 recipes" aria-label="Search recipes">
+      </label>
+      <div class="chips" role="group" aria-label="Filter by cuisine"><button class="chip is-active" data-filter="all">All</button><button class="chip" data-filter="Filipino">Filipino</button><button class="chip" data-filter="Korean">Korean</button><button class="chip" data-filter="Japanese">Japanese</button><button class="chip" data-filter="Chinese">Chinese</button><button class="chip" data-filter="Italian">Italian</button><button class="chip" data-filter="Spanish">Spanish</button></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <p class="muted small" id="result-count" aria-live="polite"></p>
+    <div class="grid grid-3" id="recipe-grid"><a class="recipe-card" href="recipe/albondigas.html" data-cuisine="Spanish" data-search="albondigas albondigas spanish meatballs in a flavorful tomato-based sauce. spanish">
+  <div class="thumb"><img src="images/albondigas.jpg" alt="Albondigas" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Spanish</span>
+    <h3>Albondigas</h3>
+    <p>Spanish meatballs in a flavorful tomato-based sauce.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/bulalo.html" data-cuisine="Filipino" data-search="beef bulalo beef bulalo a hearty beef bone marrow soup, often served with vegetables and potatoes. filipino">
+  <div class="thumb"><img src="images/bulalo.jpg" alt="Beef Bulalo" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Filipino</span>
+    <h3>Beef Bulalo</h3>
+    <p>A hearty beef bone marrow soup, often served with vegetables and potatoes.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/bibimbap.html" data-cuisine="Korean" data-search="bibimbap bibimbap a classic korean dish made with rice, assorted vegetables, a fried egg, and spicy gochujang (chili paste). korean">
+  <div class="thumb"><img src="images/bibimbap.jpg" alt="Bibimbap" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Korean</span>
+    <h3>Bibimbap</h3>
+    <p>A classic Korean dish made with rice, assorted vegetables, a fried egg, and spicy gochujang (chili paste).</p>
+  </div>
+</a><a class="recipe-card" href="recipe/bicol.html" data-cuisine="Filipino" data-search="bicol express bicol express a spicy dish made with pork and coconut milk, known for its bold flavors. filipino">
+  <div class="thumb"><img src="images/bicol.jpg" alt="Bicol Express" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Filipino</span>
+    <h3>Bicol Express</h3>
+    <p>A spicy dish made with pork and coconut milk, known for its bold flavors.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/braised-pork.html" data-cuisine="Chinese" data-search="braised pork belly braised pork belly tender pork belly slow-cooked in a savory soy-based sauce with spices. chinese">
+  <div class="thumb"><img src="images/braised-pork.jpg" alt="Braised Pork Belly" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Chinese</span>
+    <h3>Braised Pork Belly</h3>
+    <p>Tender pork belly slow-cooked in a savory soy-based sauce with spices.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/bruschetta.html" data-cuisine="Italian" data-search="bruschetta bruschetta a popular italian appetizer made with toasted bread, garlic, tomatoes, and olive oil. italian">
+  <div class="thumb"><img src="images/bruschetta.jpg" alt="Bruschetta" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Italian</span>
+    <h3>Bruschetta</h3>
+    <p>A popular Italian appetizer made with toasted bread, garlic, tomatoes, and olive oil.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/caprese-salad.html" data-cuisine="Italian" data-search="caprese salad caprese salad a fresh salad made with tomatoes, mozzarella cheese, and basil, drizzled with olive oil. italian">
+  <div class="thumb"><img src="images/caprese-salad.jpg" alt="Caprese Salad" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Italian</span>
+    <h3>Caprese Salad</h3>
+    <p>A fresh salad made with tomatoes, mozzarella cheese, and basil, drizzled with olive oil.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/char-siu.html" data-cuisine="Chinese" data-search="char siu (chinese pork bbq) char siu (chinese pork bbq) sweet and savory barbecue pork, marinated and roasted to perfection. chinese">
+  <div class="thumb"><img src="images/char-siu.jpg" alt="Char Siu (Chinese Pork BBQ)" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Chinese</span>
+    <h3>Char Siu (Chinese Pork BBQ)</h3>
+    <p>Sweet and savory barbecue pork, marinated and roasted to perfection.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/adobo.html" data-cuisine="Filipino" data-search="chicken adobo chicken adobo a classic filipino dish made with soy sauce, vinegar, garlic, and spices. filipino">
+  <div class="thumb"><img src="images/chicken-adobo.jpg" alt="Chicken Adobo" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Filipino</span>
+    <h3>Chicken Adobo</h3>
+    <p>A classic Filipino dish made with soy sauce, vinegar, garlic, and spices.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/churros.html" data-cuisine="Spanish" data-search="churros con chocolate churros con chocolate deep-fried dough pastries served with thick chocolate sauce. spanish">
+  <div class="thumb"><img src="images/churros.jpg" alt="Churros con Chocolate" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Spanish</span>
+    <h3>Churros con Chocolate</h3>
+    <p>Deep-fried dough pastries served with thick chocolate sauce.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/croquetas.html" data-cuisine="Spanish" data-search="croquetas croquetas crispy fried snacks filled with ham, chicken, or mushrooms. spanish">
+  <div class="thumb"><img src="images/croquetas.jpg" alt="Croquetas" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Spanish</span>
+    <h3>Croquetas</h3>
+    <p>Crispy fried snacks filled with ham, chicken, or mushrooms.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/dumpling.html" data-cuisine="Chinese" data-search="dumplings (jiaozi) dumplings (jiaozi) pork-filled dumplings served steamed or fried with dipping sauce. chinese">
+  <div class="thumb"><img src="images/dumpling.jpg" alt="Dumplings (Jiaozi)" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Chinese</span>
+    <h3>Dumplings (Jiaozi)</h3>
+    <p>Pork-filled dumplings served steamed or fried with dipping sauce.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/empanadas.html" data-cuisine="Spanish" data-search="empanadas empanadas delicious pastry pockets filled with savory meats or vegetables. spanish">
+  <div class="thumb"><img src="images/empanadas.jpg" alt="Empanadas" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Spanish</span>
+    <h3>Empanadas</h3>
+    <p>Delicious pastry pockets filled with savory meats or vegetables.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/escalavida.html" data-cuisine="Spanish" data-search="escalavida escalavida grilled vegetables like eggplant, peppers, and tomatoes, often served as a side dish. spanish">
+  <div class="thumb"><img src="images/escalavida.jpg" alt="Escalavida" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Spanish</span>
+    <h3>Escalavida</h3>
+    <p>Grilled vegetables like eggplant, peppers, and tomatoes, often served as a side dish.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/frittata.html" data-cuisine="Italian" data-search="frittata frittata a delicious italian-style omelette, made with eggs, vegetables, and sometimes meat or cheese. italian">
+  <div class="thumb"><img src="images/frittata.jpg" alt="Frittata" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Italian</span>
+    <h3>Frittata</h3>
+    <p>A delicious Italian-style omelette, made with eggs, vegetables, and sometimes meat or cheese.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/galbi.html" data-cuisine="Korean" data-search="galbi galbi (korean bbq ribs) korean-style grilled short ribs marinated in a sweet and savory sauce, often served with rice and kimchi. korean">
+  <div class="thumb"><img src="images/galbi.jpg" alt="Galbi" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Korean</span>
+    <h3>Galbi</h3>
+    <p>Korean-style grilled short ribs marinated in a sweet and savory sauce, often served with rice and kimchi.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/gambas-ajillo.html" data-cuisine="Spanish" data-search="gambas al ajillo gambas al ajillo shrimp cooked in garlic, olive oil, and chili peppers. spanish">
+  <div class="thumb"><img src="images/gambas-ajillo.jpg" alt="Gambas al Ajillo" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Spanish</span>
+    <h3>Gambas al Ajillo</h3>
+    <p>Shrimp cooked in garlic, olive oil, and chili peppers.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/gamjatang.html" data-cuisine="Korean" data-search="gamjatang gamjatang a spicy and hearty pork bone soup, typically served with potatoes, vegetables, and a touch of chili. korean">
+  <div class="thumb"><img src="images/gamjatang.jpg" alt="Gamjatang" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Korean</span>
+    <h3>Gamjatang</h3>
+    <p>A spicy and hearty pork bone soup, typically served with potatoes, vegetables, and a touch of chili.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/gazpacho.html" data-cuisine="Spanish" data-search="gazpacho gazpacho a refreshing cold soup made with tomatoes, peppers, cucumbers, and olive oil. spanish">
+  <div class="thumb"><img src="images/gazpacho.jpg" alt="Gazpacho" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Spanish</span>
+    <h3>Gazpacho</h3>
+    <p>A refreshing cold soup made with tomatoes, peppers, cucumbers, and olive oil.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/gopchang.html" data-cuisine="Korean" data-search="gopchang gopchang a popular dish made with grilled beef or pork intestines, known for its unique texture and bold flavors. korean">
+  <div class="thumb"><img src="images/gopchang.jpg" alt="Gopchang" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Korean</span>
+    <h3>Gopchang</h3>
+    <p>A popular dish made with grilled beef or pork intestines, known for its unique texture and bold flavors.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/gyoza.html" data-cuisine="Japanese" data-search="gyoza gyoza japanese dumplings filled with ground meat and vegetables, typically served steamed or pan-fried. japanese">
+  <div class="thumb"><img src="images/gyoza.jpg" alt="Gyoza" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Japanese</span>
+    <h3>Gyoza</h3>
+    <p>Japanese dumplings filled with ground meat and vegetables, typically served steamed or pan-fried.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/haemul-pajeon.html" data-cuisine="Korean" data-search="haemul pajeon haemul-pajeon (korean seafood pancake) a savory korean pancake filled with seafood, vegetables, and a crispy texture. korean">
+  <div class="thumb"><img src="images/haemul-pajeon.jpg" alt="Haemul Pajeon" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Korean</span>
+    <h3>Haemul Pajeon</h3>
+    <p>A savory Korean pancake filled with seafood, vegetables, and a crispy texture.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/jjajangmyeon.html" data-cuisine="Korean" data-search="jjajangmyeon jjajangmyeon a savory noodle dish served with black bean paste, pork, and vegetables, offering a rich, umami flavor. korean">
+  <div class="thumb"><img src="images/jjajangmyeon.jpg" alt="Jjajangmyeon" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Korean</span>
+    <h3>Jjajangmyeon</h3>
+    <p>A savory noodle dish served with black bean paste, pork, and vegetables, offering a rich, umami flavor.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/kare-kare.html" data-cuisine="Filipino" data-search="kare-kare kare-kare a creamy peanut-based stew with oxtail, tripe, and vegetables. filipino">
+  <div class="thumb"><img src="images/kare-kare.png" alt="Kare-Kare" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Filipino</span>
+    <h3>Kare-Kare</h3>
+    <p>A creamy peanut-based stew with oxtail, tripe, and vegetables.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/kimbap.html" data-cuisine="Korean" data-search="kimbap kimbap korean rice rolls filled with vegetables, eggs, and meat, similar to sushi, but with a unique seasoning. korean">
+  <div class="thumb"><img src="images/Kimbap.jpg" alt="Kimbap" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Korean</span>
+    <h3>Kimbap</h3>
+    <p>Korean rice rolls filled with vegetables, eggs, and meat, similar to sushi, but with a unique seasoning.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/kimchi.html" data-cuisine="Korean" data-search="kimchi kimchi a traditional korean side dish made with fermented vegetables, typically cabbage, seasoned with garlic, ginger, and chili. korean">
+  <div class="thumb"><img src="images/kimchi.jpg" alt="Kimchi" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Korean</span>
+    <h3>Kimchi</h3>
+    <p>A traditional Korean side dish made with fermented vegetables, typically cabbage, seasoned with garlic, ginger, and chili.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/kungpao.html" data-cuisine="Chinese" data-search="kung pao chicken kung pao chicken a stir-fried chicken dish with peanuts, vegetables, and a spicy-sweet sauce. chinese">
+  <div class="thumb"><img src="images/kungpao.jpg" alt="Kung Pao Chicken" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Chinese</span>
+    <h3>Kung Pao Chicken</h3>
+    <p>A stir-fried chicken dish with peanuts, vegetables, and a spicy-sweet sauce.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/lasagna.html" data-cuisine="Italian" data-search="lasagna lasagna a comforting italian pasta dish made with layers of noodles, ground meat, and cheese. italian">
+  <div class="thumb"><img src="images/lasagna.jpg" alt="Lasagna" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Italian</span>
+    <h3>Lasagna</h3>
+    <p>A comforting Italian pasta dish made with layers of noodles, ground meat, and cheese.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/shanghai.html" data-cuisine="Filipino" data-search="lumpiang shanghai lumpiang shanghai a popular spring roll filled with ground pork and spices. filipino">
+  <div class="thumb"><img src="images/shanghai.png" alt="Lumpiang Shanghai" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Filipino</span>
+    <h3>Lumpiang Shanghai</h3>
+    <p>A popular spring roll filled with ground pork and spices.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/mapo.html" data-cuisine="Chinese" data-search="mapo tofu mapo tofu a spicy sichuan dish made with tofu, ground pork, and a flavorful chili sauce. chinese">
+  <div class="thumb"><img src="images/mapo.jpg" alt="Mapo Tofu" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Chinese</span>
+    <h3>Mapo Tofu</h3>
+    <p>A spicy Sichuan dish made with tofu, ground pork, and a flavorful chili sauce.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/pizza.html" data-cuisine="Italian" data-search="margherita pizza margherita pizza a delicious pizza topped with tomatoes, mozzarella cheese, and basil. italian">
+  <div class="thumb"><img src="images/pizza.jpg" alt="Margherita Pizza" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Italian</span>
+    <h3>Margherita Pizza</h3>
+    <p>A delicious pizza topped with tomatoes, mozzarella cheese, and basil.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/ramen.html" data-cuisine="Japanese" data-search="miso ramen miso ramen a flavorful ramen dish made with miso-based broth, topped with noodles, vegetables, and meat. japanese">
+  <div class="thumb"><img src="images/ramen.jpg" alt="Miso Ramen" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Japanese</span>
+    <h3>Miso Ramen</h3>
+    <p>A flavorful ramen dish made with miso-based broth, topped with noodles, vegetables, and meat.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/onigiri.html" data-cuisine="Japanese" data-search="onigiri onigiri rice balls typically filled with pickled plum, salted salmon, or other ingredients, wrapped in nori. japanese">
+  <div class="thumb"><img src="images/onigiri.jpg" alt="Onigiri" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Japanese</span>
+    <h3>Onigiri</h3>
+    <p>Rice balls typically filled with pickled plum, salted salmon, or other ingredients, wrapped in nori.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/orange-chicken.html" data-cuisine="Chinese" data-search="orange chicken orange chicken crispy chicken pieces coated in a tangy and sweet orange sauce. chinese">
+  <div class="thumb"><img src="images/orange-chicken.jpg" alt="Orange Chicken" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Chinese</span>
+    <h3>Orange Chicken</h3>
+    <p>Crispy chicken pieces coated in a tangy and sweet orange sauce.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/osso-buco.html" data-cuisine="Italian" data-search="osso buco osso buco a flavorful italian dish featuring braised veal shanks in a rich tomato and vegetable sauce. italian">
+  <div class="thumb"><img src="images/osso-buco.jpg" alt="Osso Buco" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Italian</span>
+    <h3>Osso Buco</h3>
+    <p>A flavorful Italian dish featuring braised veal shanks in a rich tomato and vegetable sauce.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/paella.html" data-cuisine="Spanish" data-search="paella paella a famous spanish rice dish with saffron, seafood, and vegetables. spanish">
+  <div class="thumb"><img src="images/paella.jpg" alt="Paella" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Spanish</span>
+    <h3>Paella</h3>
+    <p>A famous Spanish rice dish with saffron, seafood, and vegetables.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/pancit.html" data-cuisine="Filipino" data-search="pancit pancit a stir-fried noodle dish mixed with vegetables and meat. filipino">
+  <div class="thumb"><img src="images/pancit.jpg" alt="Pancit" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Filipino</span>
+    <h3>Pancit</h3>
+    <p>A stir-fried noodle dish mixed with vegetables and meat.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/panna-cotta.html" data-cuisine="Italian" data-search="panna cotta panna cotta a creamy italian dessert made with sweetened cream and set with gelatin. italian">
+  <div class="thumb"><img src="images/panna-cotta.jpg" alt="Panna Cotta" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Italian</span>
+    <h3>Panna Cotta</h3>
+    <p>A creamy Italian dessert made with sweetened cream and set with gelatin.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/duck.html" data-cuisine="Chinese" data-search="peking duck peking duck a crispy-skinned duck served with pancakes, hoisin sauce, and fresh vegetables. chinese">
+  <div class="thumb"><img src="images/peking-duck.jpg" alt="Peking Duck" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Chinese</span>
+    <h3>Peking Duck</h3>
+    <p>A crispy-skinned duck served with pancakes, hoisin sauce, and fresh vegetables.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/pisto.html" data-cuisine="Spanish" data-search="pisto pisto a spanish vegetable stew, often served with fried eggs on top. spanish">
+  <div class="thumb"><img src="images/pisto.jpg" alt="Pisto" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Spanish</span>
+    <h3>Pisto</h3>
+    <p>A Spanish vegetable stew, often served with fried eggs on top.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/polenta.html" data-cuisine="Italian" data-search="polenta polenta a traditional italian dish made from cornmeal, often served with meat, vegetables, or cheese. italian">
+  <div class="thumb"><img src="images/polenta.jpg" alt="Polenta" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Italian</span>
+    <h3>Polenta</h3>
+    <p>A traditional Italian dish made from cornmeal, often served with meat, vegetables, or cheese.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/giniling.html" data-cuisine="Filipino" data-search="pork giniling pork giniling a ground pork stew with vegetables, often served with rice. filipino">
+  <div class="thumb"><img src="images/giniling.jpg" alt="Pork Giniling" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Filipino</span>
+    <h3>Pork Giniling</h3>
+    <p>A ground pork stew with vegetables, often served with rice.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/risotto.html" data-cuisine="Italian" data-search="risotto risotto a creamy italian rice dish, often made with seafood, mushrooms, or vegetables. italian">
+  <div class="thumb"><img src="images/risotto.jpg" alt="Risotto" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Italian</span>
+    <h3>Risotto</h3>
+    <p>A creamy Italian rice dish, often made with seafood, mushrooms, or vegetables.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/samgyeopsal.html" data-cuisine="Korean" data-search="samgyeopsal samgyeopsal (korean grilled pork belly) grilled pork belly served with various accompaniments, including garlic, sauces, and fresh vegetables. korean">
+  <div class="thumb"><img src="images/samgyeopsal.jpg" alt="Samgyeopsal" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Korean</span>
+    <h3>Samgyeopsal</h3>
+    <p>Grilled pork belly served with various accompaniments, including garlic, sauces, and fresh vegetables.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/shabu-shabu.html" data-cuisine="Japanese" data-search="shabu-shabu shabu-shabu a hot pot dish where thinly sliced beef and vegetables are cooked in a boiling pot of broth. japanese">
+  <div class="thumb"><img src="images/shabu-shabu.jpg" alt="Shabu-Shabu" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Japanese</span>
+    <h3>Shabu-Shabu</h3>
+    <p>A hot pot dish where thinly sliced beef and vegetables are cooked in a boiling pot of broth.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/sichuan.html" data-cuisine="Chinese" data-search="sichuan boiled fish (shui zhu yu) sichuan boiled fish a fiery fish dish from sichuan, cooked with chili peppers and sichuan peppercorns. chinese">
+  <div class="thumb"><img src="images/sichuan.jpg" alt="Sichuan Boiled Fish (Shui Zhu Yu)" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Chinese</span>
+    <h3>Sichuan Boiled Fish (Shui Zhu Yu)</h3>
+    <p>A fiery fish dish from Sichuan, cooked with chili peppers and Sichuan peppercorns.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/sinigang.html" data-cuisine="Filipino" data-search="sinigang na hipon sinigang na hipon a sour shrimp soup made with tamarind, tomatoes, and assorted vegetables. filipino">
+  <div class="thumb"><img src="images/sinigang.jpg" alt="Sinigang na Hipon" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Filipino</span>
+    <h3>Sinigang na Hipon</h3>
+    <p>A sour shrimp soup made with tamarind, tomatoes, and assorted vegetables.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/soba.html" data-cuisine="Japanese" data-search="soba soba buckwheat noodles served hot or cold, often accompanied by dipping sauce or in soups. japanese">
+  <div class="thumb"><img src="images/soba.jpg" alt="Soba" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Japanese</span>
+    <h3>Soba</h3>
+    <p>Buckwheat noodles served hot or cold, often accompanied by dipping sauce or in soups.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/sushi.html" data-cuisine="Japanese" data-search="sushi sushi a traditional japanese dish consisting of vinegared rice, seafood, and various other ingredients. japanese">
+  <div class="thumb"><img src="images/sushi.jpg" alt="Sushi" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Japanese</span>
+    <h3>Sushi</h3>
+    <p>A traditional Japanese dish consisting of vinegared rice, seafood, and various other ingredients.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/sweetnsourpork.html" data-cuisine="Chinese" data-search="sweet and sour pork sweet and sour pork a tangy dish with pork, bell peppers, and pineapple in a sweet and sour sauce. chinese">
+  <div class="thumb"><img src="images/sweetnsourpork.jpg" alt="Sweet and Sour Pork" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Chinese</span>
+    <h3>Sweet and Sour Pork</h3>
+    <p>A tangy dish with pork, bell peppers, and pineapple in a sweet and sour sauce.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/takoyaki.html" data-cuisine="Japanese" data-search="takoyaki takoyaki a popular street food made from a diced octopus, topped with takoyaki sauce and bonito flakes. japanese">
+  <div class="thumb"><img src="images/takoyaki.jpg" alt="Takoyaki" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Japanese</span>
+    <h3>Takoyaki</h3>
+    <p>A popular street food made from a diced octopus, topped with takoyaki sauce and bonito flakes.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/tinola.html" data-cuisine="Filipino" data-search="tinolang manok tinolang manok a comforting chicken soup with ginger and green papaya. filipino">
+  <div class="thumb"><img src="images/tinola.jpg" alt="Tinolang Manok" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Filipino</span>
+    <h3>Tinolang Manok</h3>
+    <p>A comforting chicken soup with ginger and green papaya.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/tonkatsu.html" data-cuisine="Japanese" data-search="tonkatsu tonkatsu a breaded and deep-fried pork cutlet, often served with shredded cabbage and tonkatsu sauce. japanese">
+  <div class="thumb"><img src="images/tonkatsu.jpg" alt="Tonkatsu" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Japanese</span>
+    <h3>Tonkatsu</h3>
+    <p>A breaded and deep-fried pork cutlet, often served with shredded cabbage and tonkatsu sauce.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/udon.html" data-cuisine="Japanese" data-search="udon udon thick and chewy wheat noodles served in a broth with various toppings like tempura or green onions. japanese">
+  <div class="thumb"><img src="images/udon.jpg" alt="Udon" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Japanese</span>
+    <h3>Udon</h3>
+    <p>Thick and chewy wheat noodles served in a broth with various toppings like tempura or green onions.</p>
+  </div>
+</a></div>
+    <p class="empty" id="no-results" hidden>No recipes match your search. Try another word or cuisine.</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html">Kitchen Secrets</a>
+      <p class="muted">Cook smart, taste great.</p>
+      <div class="socials">
+        <a href="https://www.facebook.com/share/3Vi8GuPYWoBFoZxi/?mibextid=LQQJ4d" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/ksformula?igsh=MWNzeW1mYTNoZnBkaA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Cuisines</h4>
+      <ul><li><a href="Filipino.html">Filipino</a></li><li><a href="Korean.html">Korean</a></li><li><a href="Japanese.html">Japanese</a></li><li><a href="Chinese.html">Chinese</a></li><li><a href="Italian.html">Italian</a></li><li><a href="Spanish.html">Spanish</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">All recipes</a></li>
+        <li><a href="index.html#about">About us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:KitchenSecrets@gmail.com"><i class="fa-regular fa-envelope"></i> KitchenSecrets@gmail.com</a></li>
+        <li><span><i class="fa-solid fa-location-dot"></i> 123-456 Araneta Street, Bacolod City</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">&copy; 2026 Kitchen Secrets. All rights reserved.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,154 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Polenta</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
-    <link rel="stylesheet" href="../css/global.css">
-    <style>
-        /* Custom styles */
-        .navbar, footer {
-            background-color: #343a40;
-        }
-        .navbar-brand, .nav-link, footer p {
-            color: #fff !important;
-        }
-        .recipe-header {
-            text-align: center;
-            background-color: #a4d4ae;
-            color: #333;
-            padding: 60px 0;
-        }
-        .ingredients, .procedure {
-            margin: 30px 0;
-            background-color: #eef5eb;
-            padding: 20px;
-            border-radius: 8px;
-        }
-        .ingredients h3, .procedure h3 {
-            font-size: 1.5rem;
-            color: #333;
-        }
-        footer {
-            padding: 20px;
-            color: #fff;
-        }
-        .footer-links, .social-icons {
-            color: #ffffff !important;
-            text-decoration: none;
-        }
-        .footer-links li {
-            list-style: none;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polenta | Kitchen Secrets</title>
+  <meta name="description" content="A traditional Italian dish made from cornmeal, often served with meat, vegetables, or cheese.">
+  <link rel="icon" href="../images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-dark">
-    <div class="container">
-        <a class="navbar-brand" href="#">Kitchen Secrets</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                    <a class="nav-link" href="../homepage.html">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">About us</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Contact us</a>
-                </li>
-            </ul>
-            <!-- Search Box -->
-            <form class="d-flex" role="search">
-                <input class="form-control me-2" type="search" placeholder="Search recipes" aria-label="Search">
-                <button class="btn btn-outline-light" type="submit">Search</button>
-            </form>
-        </div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html">Kitchen Secrets</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><i class="fa-solid fa-bars"></i></button>
+    <div class="nav-menu" id="nav-menu">
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#cuisines">Cuisines</a></li>
+        <li><a href="../recipes.html" aria-current="page">All recipes</a></li>
+        <li><a href="../index.html#about">About</a></li>
+      </ul>
+      <form class="nav-search" action="../recipes.html" role="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" name="q" placeholder="Search recipes" aria-label="Search recipes">
+      </form>
     </div>
-</nav>
+  </div>
+</header>
 
-<section class="recipe-header">
-    <div class="container">
-        <h1 class="text-dark">Polenta</h1>
+<main>
+<section class="recipe-hero">
+  <div class="container recipe-hero-grid">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> <span>/</span> <a href="../Italian.html">Italian</a> <span>/</span> Polenta</nav>
+      <span class="tag">Italian</span>
+      <h1>Polenta</h1>
+      <p class="lead">A traditional Italian dish made from cornmeal, often served with meat, vegetables, or cheese.</p>
+      <ul class="meta">
+        <li><i class="fa-solid fa-basket-shopping"></i> 6 ingredients</li>
+        <li><i class="fa-solid fa-list-ol"></i> 5 steps</li>
+        <li><button class="link-btn" onclick="window.print()"><i class="fa-solid fa-print"></i> Print</button></li>
+      </ul>
     </div>
+    <img class="recipe-photo" src="../images/polenta.jpg" alt="Polenta">
+  </div>
 </section>
 
-
-
-<div class="container my-4">
-    <div class="row" style="background-image: url('../images/polenta.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 70px; border-radius: 8px;">
-        <div class="col-md-6">
-            <div class="ingredients text-white p-3" style="background-color: rgba(0, 0, 0, 0.6); border-radius: 8px;">
-                <h3 class="text-white">Ingredients:</h3>
-                <ul>
-                    <li>1 cup cornmeal</li>
-                    <li>4 cups water or chicken broth</li>
-                    <li>1 teaspoon salt</li>
-                    <li>2 tablespoons butter</li>
-                    <li>1/4 cup grated Parmesan cheese</li>
-                    <li>Optional: Fresh herbs for garnish</li>
-                </ul>
-            </div>
-        </div>
-        
-       <div class="col-md-6">
-        <div class="procedure text-white p-3" style="background-color: rgba(0, 0, 0, 0.6); border-radius: 8px;">
-            <h3 class="text-white">Procedure:</h3>
-            <ol>
-                <li>Bring water or broth to a boil in a medium saucepan. Add salt.</li>
-                <li>Gradually whisk in the cornmeal to prevent lumps.</li>
-                <li>Reduce heat to low and cook, stirring frequently, for about 25-30 minutes, until thick and creamy.</li>
-                <li>Stir in butter and Parmesan cheese until melted and well combined.</li>
-                <li>Serve hot as a side dish or let it cool, slice, and fry for a crispy variation.</li>
-            </ol>
-        </div>
+<section class="section">
+  <div class="container recipe-body">
+    <aside class="panel ingredients">
+      <h2>Ingredients</h2>
+      <p class="muted small">Tap to tick off what you have.</p>
+      <ul class="checklist"><li><label><input type="checkbox"><span>1 cup cornmeal</span></label></li><li><label><input type="checkbox"><span>4 cups water or chicken broth</span></label></li><li><label><input type="checkbox"><span>1 teaspoon salt</span></label></li><li><label><input type="checkbox"><span>2 tablespoons butter</span></label></li><li><label><input type="checkbox"><span>1/4 cup grated Parmesan cheese</span></label></li><li><label><input type="checkbox"><span>Optional: Fresh herbs for garnish</span></label></li></ul>
+    </aside>
+    <div class="panel steps">
+      <h2>Procedure</h2>
+      <ol class="step-list"><li>Bring water or broth to a boil in a medium saucepan. Add salt.</li><li>Gradually whisk in the cornmeal to prevent lumps.</li><li>Reduce heat to low and cook, stirring frequently, for about 25-30 minutes, until thick and creamy.</li><li>Stir in butter and Parmesan cheese until melted and well combined.</li><li>Serve hot as a side dish or let it cool, slice, and fry for a crispy variation.</li></ol>
     </div>
-</div>
-</div
+  </div>
+</section>
 
-<footer class="footer">
-    <div class="container">
-        <div class="row">
-            <div class="footer-col">
-                <h3>Kitchen Secrets</h3>
-                <ul>
-                <li><a href="#">Home </a></li>
-                <li><a href="#">About us</a></li>
-                <li><a href="#">Contact us</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Get Help</h4>
-                <ul>
-                <li><a href="#">KitchenSecrets@gmail.com</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Contact Address</h4>
-                <ul>
-                <li><a href="#">123-456 Araneta Street, Bacolod City</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Follow us</h4>
-                <div class="social-link">
-                    <a href="#"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                </div>
-            </div>
-        </div>
-        <p>&copy; 2024 Kitchen Secrets. All rights reserved.</p>
+<section class="section section-tint no-print">
+  <div class="container">
+    <div class="section-head row-between">
+      <h2>More Italian recipes</h2>
+      <a class="btn btn-ghost" href="../Italian.html">View all Italian <i class="fa-solid fa-arrow-right"></i></a>
     </div>
+    <div class="grid grid-3"><a class="recipe-card" href="../recipe/frittata.html" data-cuisine="Italian" data-search="frittata frittata a delicious italian-style omelette, made with eggs, vegetables, and sometimes meat or cheese. italian">
+  <div class="thumb"><img src="../images/frittata.jpg" alt="Frittata" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Frittata</h3>
+    <p>A delicious Italian-style omelette, made with eggs, vegetables, and sometimes meat or cheese.</p>
+  </div>
+</a><a class="recipe-card" href="../recipe/panna-cotta.html" data-cuisine="Italian" data-search="panna cotta panna cotta a creamy italian dessert made with sweetened cream and set with gelatin. italian">
+  <div class="thumb"><img src="../images/panna-cotta.jpg" alt="Panna Cotta" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Panna Cotta</h3>
+    <p>A creamy Italian dessert made with sweetened cream and set with gelatin.</p>
+  </div>
+</a><a class="recipe-card" href="../recipe/bruschetta.html" data-cuisine="Italian" data-search="bruschetta bruschetta a popular italian appetizer made with toasted bread, garlic, tomatoes, and olive oil. italian">
+  <div class="thumb"><img src="../images/bruschetta.jpg" alt="Bruschetta" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Bruschetta</h3>
+    <p>A popular Italian appetizer made with toasted bread, garlic, tomatoes, and olive oil.</p>
+  </div>
+</a></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="../index.html">Kitchen Secrets</a>
+      <p class="muted">Cook smart, taste great.</p>
+      <div class="socials">
+        <a href="https://www.facebook.com/share/3Vi8GuPYWoBFoZxi/?mibextid=LQQJ4d" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/ksformula?igsh=MWNzeW1mYTNoZnBkaA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Cuisines</h4>
+      <ul><li><a href="../Filipino.html">Filipino</a></li><li><a href="../Korean.html">Korean</a></li><li><a href="../Japanese.html">Japanese</a></li><li><a href="../Chinese.html">Chinese</a></li><li><a href="../Italian.html">Italian</a></li><li><a href="../Spanish.html">Spanish</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../recipes.html">All recipes</a></li>
+        <li><a href="../index.html#about">About us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:KitchenSecrets@gmail.com"><i class="fa-regular fa-envelope"></i> KitchenSecrets@gmail.com</a></li>
+        <li><span><i class="fa-solid fa-location-dot"></i> 123-456 Araneta Street, Bacolod City</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">&copy; 2026 Kitchen Secrets. All rights reserved.</div>
 </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
 </body>
 </html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kitchen Secrets | Easy, tasty recipes</title>
+  <meta name="description" content="Step-by-step recipes from six cuisines, made simple for every skill level.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">Kitchen Secrets</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><i class="fa-solid fa-bars"></i></button>
+    <div class="nav-menu" id="nav-menu">
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="index.html#cuisines">Cuisines</a></li>
+        <li><a href="recipes.html">All recipes</a></li>
+        <li><a href="index.html#about">About</a></li>
+      </ul>
+      <form class="nav-search" action="recipes.html" role="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" name="q" placeholder="Search recipes" aria-label="Search recipes">
+      </form>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow">Cook smart, taste great</span>
+      <h1>Cook like a pro with <em>easy</em>, <em>tasty</em> recipes</h1>
+      <p class="lead">Discover simple, step-by-step guides to create flavorful dishes you'll love. Perfect for all skill levels, these recipes make gourmet cooking effortless and enjoyable.</p>
+      <form class="hero-search" action="recipes.html" role="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" name="q" placeholder="Try &ldquo;adobo&rdquo;, &ldquo;ramen&rdquo; or &ldquo;paella&rdquo;" aria-label="Search recipes">
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <ul class="stats">
+        <li><strong>54</strong> recipes</li>
+        <li><strong>6</strong> cuisines</li>
+        <li><strong>100%</strong> step-by-step</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <img class="art-main" src="images/chicken-adobo.jpg" alt="">
+      <img class="art-a" src="images/sushi.jpg" alt="">
+      <img class="art-b" src="images/osso-buco.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cuisines">
+  <div class="container">
+    <div class="section-head">
+      <h2>Explore by cuisine</h2>
+      <p class="muted">Six kitchens, one table. Pick a cuisine to see its recipes.</p>
+    </div>
+    <div class="grid grid-3"><a class="cuisine-card" href="Filipino.html">
+  <img src="images/filipino.jpg" alt="Filipino cuisine" loading="lazy">
+  <div class="cuisine-card-body">
+    <h3>Filipino</h3>
+    <p>A unique blend of savory, sour, and sweet flavors.</p>
+    <span class="count">9 recipes <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+</a><a class="cuisine-card" href="Korean.html">
+  <img src="images/korean.jpg" alt="Korean cuisine" loading="lazy">
+  <div class="cuisine-card-body">
+    <h3>Korean</h3>
+    <p>Rich, bold and flavorful dishes sure to delight.</p>
+    <span class="count">9 recipes <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+</a><a class="cuisine-card" href="Japanese.html">
+  <img src="images/japanese.jpg" alt="Japanese cuisine" loading="lazy">
+  <div class="cuisine-card-body">
+    <h3>Japanese</h3>
+    <p>Fresh ingredients and delicate, balanced flavors.</p>
+    <span class="count">9 recipes <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+</a><a class="cuisine-card" href="Chinese.html">
+  <img src="images/chinese.jpg" alt="Chinese cuisine" loading="lazy">
+  <div class="cuisine-card-body">
+    <h3>Chinese</h3>
+    <p>Diverse flavors and aromatic spices.</p>
+    <span class="count">9 recipes <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+</a><a class="cuisine-card" href="Italian.html">
+  <img src="images/italian.jpg" alt="Italian cuisine" loading="lazy">
+  <div class="cuisine-card-body">
+    <h3>Italian</h3>
+    <p>Rich flavors and hearty, comforting dishes.</p>
+    <span class="count">9 recipes <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+</a><a class="cuisine-card" href="Spanish.html">
+  <img src="images/spanish.jpg" alt="Spanish cuisine" loading="lazy">
+  <div class="cuisine-card-body">
+    <h3>Spanish</h3>
+    <p>Vibrant dishes filled with robust flavors.</p>
+    <span class="count">9 recipes <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+</a></div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="container">
+    <div class="section-head row-between">
+      <div>
+        <h2>Popular picks</h2>
+        <p class="muted">A favorite from every cuisine to get you started.</p>
+      </div>
+      <a class="btn btn-ghost" href="recipes.html">See all recipes <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="grid grid-3"><a class="recipe-card" href="recipe/adobo.html" data-cuisine="Filipino" data-search="chicken adobo chicken adobo a classic filipino dish made with soy sauce, vinegar, garlic, and spices. filipino">
+  <div class="thumb"><img src="images/chicken-adobo.jpg" alt="Chicken Adobo" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Filipino</span>
+    <h3>Chicken Adobo</h3>
+    <p>A classic Filipino dish made with soy sauce, vinegar, garlic, and spices.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/bibimbap.html" data-cuisine="Korean" data-search="bibimbap bibimbap a classic korean dish made with rice, assorted vegetables, a fried egg, and spicy gochujang (chili paste). korean">
+  <div class="thumb"><img src="images/bibimbap.jpg" alt="Bibimbap" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Korean</span>
+    <h3>Bibimbap</h3>
+    <p>A classic Korean dish made with rice, assorted vegetables, a fried egg, and spicy gochujang (chili paste).</p>
+  </div>
+</a><a class="recipe-card" href="recipe/sushi.html" data-cuisine="Japanese" data-search="sushi sushi a traditional japanese dish consisting of vinegared rice, seafood, and various other ingredients. japanese">
+  <div class="thumb"><img src="images/sushi.jpg" alt="Sushi" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Japanese</span>
+    <h3>Sushi</h3>
+    <p>A traditional Japanese dish consisting of vinegared rice, seafood, and various other ingredients.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/mapo.html" data-cuisine="Chinese" data-search="mapo tofu mapo tofu a spicy sichuan dish made with tofu, ground pork, and a flavorful chili sauce. chinese">
+  <div class="thumb"><img src="images/mapo.jpg" alt="Mapo Tofu" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Chinese</span>
+    <h3>Mapo Tofu</h3>
+    <p>A spicy Sichuan dish made with tofu, ground pork, and a flavorful chili sauce.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/pizza.html" data-cuisine="Italian" data-search="margherita pizza margherita pizza a delicious pizza topped with tomatoes, mozzarella cheese, and basil. italian">
+  <div class="thumb"><img src="images/pizza.jpg" alt="Margherita Pizza" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Italian</span>
+    <h3>Margherita Pizza</h3>
+    <p>A delicious pizza topped with tomatoes, mozzarella cheese, and basil.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/paella.html" data-cuisine="Spanish" data-search="paella paella a famous spanish rice dish with saffron, seafood, and vegetables. spanish">
+  <div class="thumb"><img src="images/paella.jpg" alt="Paella" loading="lazy"></div>
+  <div class="recipe-card-body">
+    <span class="tag">Spanish</span>
+    <h3>Paella</h3>
+    <p>A famous Spanish rice dish with saffron, seafood, and vegetables.</p>
+  </div>
+</a></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container about">
+    <img src="images/logo.png" alt="Kitchen Secrets logo: Cook smart, taste great">
+    <div>
+      <h2>About Kitchen Secrets</h2>
+      <p>Kitchen Secrets brings together recipes from the Philippines, Korea, Japan, China, Italy and Spain, written as simple, step-by-step guides. Whether you're making your first adobo or your hundredth paella, every recipe lists exactly what you need and what to do next.</p>
+      <p>Questions or a recipe to share? Email us at <a href="mailto:KitchenSecrets@gmail.com">KitchenSecrets@gmail.com</a>.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html">Kitchen Secrets</a>
+      <p class="muted">Cook smart, taste great.</p>
+      <div class="socials">
+        <a href="https://www.facebook.com/share/3Vi8GuPYWoBFoZxi/?mibextid=LQQJ4d" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/ksformula?igsh=MWNzeW1mYTNoZnBkaA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Cuisines</h4>
+      <ul><li><a href="Filipino.html">Filipino</a></li><li><a href="Korean.html">Korean</a></li><li><a href="Japanese.html">Japanese</a></li><li><a href="Chinese.html">Chinese</a></li><li><a href="Italian.html">Italian</a></li><li><a href="Spanish.html">Spanish</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">All recipes</a></li>
+        <li><a href="index.html#about">About us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:KitchenSecrets@gmail.com"><i class="fa-regular fa-envelope"></i> KitchenSecrets@gmail.com</a></li>
+        <li><span><i class="fa-solid fa-location-dot"></i> 123-456 Araneta Street, Bacolod City</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">&copy; 2026 Kitchen Secrets. All rights reserved.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

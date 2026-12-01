@@ -1,164 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pancit</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
-    <link rel="stylesheet" href="../css/global.css">
-    <style>
-        /* Custom styles */
-        .navbar, footer {
-            background-color: #343a40;
-        }
-        .navbar-brand, .nav-link, footer p {
-            color: #fff !important;
-        }
-        .recipe-header {
-            text-align: center;
-            background-color: #a4d4ae;
-            color: #333;
-            padding: 60px 0;
-        }
-        .ingredients, .procedure {
-            margin: 30px 0;
-            background-color: #eef5eb;
-            padding: 20px;
-            border-radius: 8px;
-        }
-        .ingredients h3, .procedure h3 {
-            font-size: 1.5rem;
-            color: #333;
-        }
-        footer {
-            padding: 20px;
-            color: #fff;
-        }
-        .footer-links, .social-icons {
-            color: #ffffff !important;
-            text-decoration: none;
-        }
-        .footer-links li {
-            list-style: none;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pancit | Kitchen Secrets</title>
+  <meta name="description" content="A stir-fried noodle dish mixed with vegetables and meat.">
+  <link rel="icon" href="../images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-dark">
-    <div class="container">
-        <a class="navbar-brand" href="#">Kitchen Secrets</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                    <a class="nav-link" href="../Filipino.html">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">About us</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Contact us</a>
-                </li>
-            </ul>
-            <!-- Search Box -->
-            <form class="d-flex" role="search">
-                <input class="form-control me-2" type="search" placeholder="Search recipes" aria-label="Search">
-                <button class="btn btn-outline-light" type="submit">Search</button>
-            </form>
-        </div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html">Kitchen Secrets</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><i class="fa-solid fa-bars"></i></button>
+    <div class="nav-menu" id="nav-menu">
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#cuisines">Cuisines</a></li>
+        <li><a href="../recipes.html" aria-current="page">All recipes</a></li>
+        <li><a href="../index.html#about">About</a></li>
+      </ul>
+      <form class="nav-search" action="../recipes.html" role="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" name="q" placeholder="Search recipes" aria-label="Search recipes">
+      </form>
     </div>
-</nav>
+  </div>
+</header>
 
-<!-- Recipe Header Section -->
-<section class="recipe-header">
-    <div class="container">
-        <h1>Pancit</h1>
+<main>
+<section class="recipe-hero">
+  <div class="container recipe-hero-grid">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> <span>/</span> <a href="../Filipino.html">Filipino</a> <span>/</span> Pancit</nav>
+      <span class="tag">Filipino</span>
+      <h1>Pancit</h1>
+      <p class="lead">A stir-fried noodle dish mixed with vegetables and meat.</p>
+      <ul class="meta">
+        <li><i class="fa-solid fa-basket-shopping"></i> 12 ingredients</li>
+        <li><i class="fa-solid fa-list-ol"></i> 9 steps</li>
+        <li><button class="link-btn" onclick="window.print()"><i class="fa-solid fa-print"></i> Print</button></li>
+      </ul>
     </div>
+    <img class="recipe-photo" src="../images/pancit.jpg" alt="Pancit">
+  </div>
 </section>
 
-
-<div class="container my-4">
-    <div class="row" style="background-image: url('../images/pancit.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 70px; border-radius: 8px;">
-        <div class="col-md-6">
-            <div class="ingredients text-white p-3" style="background-color: rgba(0, 0, 0, 0.6); border-radius: 8px;">
-                <h3 class="text-white">Ingredients:</h3>
-                <ul>
-                    <li>250g pancit bihon (rice noodles)</li>
-                    <li>1/2 cup chicken breast, cooked and shredded</li>
-                    <li>1/2 cup shrimp, peeled and deveined (optional)</li>
-                    <li>1 medium carrot, julienned</li>
-                    <li>1 cup cabbage, shredded</li>
-                    <li>1 small onion, sliced</li>
-                    <li>3 cloves garlic, minced</li>
-                    <li>2 tablespoons soy sauce</li>
-                    <li>1 tablespoon oyster sauce</li>
-                    <li>2 cups chicken broth</li>
-                    <li>3 tablespoons cooking oil</li>
-                    <li>Lemon or calamansi (for garnish)</li>
-                </ul>
-            </div>
-        </div>
-        
-       <div class="col-md-6">
-        <div class="procedure text-white p-3" style="background-color: rgba(0, 0, 0, 0.6); border-radius: 8px;">
-            <h3 class="text-white">Procedure:</h3>
-            <ol>
-                <li>Soak the bihon noodles in water until soft, then drain.</li>
-                <li>Heat oil in a large pan and sauté garlic and onion until fragrant.</li>
-                <li>Add the chicken and shrimp. Cook until the shrimp is pink (if using).</li>
-                <li>Add the carrot and cabbage, then stir-fry until slightly tender.</li>
-                <li>Pour in the chicken broth, soy sauce, and oyster sauce. Mix well.</li>
-                <li>Add the soaked bihon noodles and stir until fully cooked and the liquid is absorbed.</li>
-                <li>Adjust seasoning if needed.</li>
-                <li>Garnish with lemon or calamansi slices.</li>
-                <li>Serve hot and enjoy!</li>
-            </ol>
-        </div>
+<section class="section">
+  <div class="container recipe-body">
+    <aside class="panel ingredients">
+      <h2>Ingredients</h2>
+      <p class="muted small">Tap to tick off what you have.</p>
+      <ul class="checklist"><li><label><input type="checkbox"><span>250g pancit bihon (rice noodles)</span></label></li><li><label><input type="checkbox"><span>1/2 cup chicken breast, cooked and shredded</span></label></li><li><label><input type="checkbox"><span>1/2 cup shrimp, peeled and deveined (optional)</span></label></li><li><label><input type="checkbox"><span>1 medium carrot, julienned</span></label></li><li><label><input type="checkbox"><span>1 cup cabbage, shredded</span></label></li><li><label><input type="checkbox"><span>1 small onion, sliced</span></label></li><li><label><input type="checkbox"><span>3 cloves garlic, minced</span></label></li><li><label><input type="checkbox"><span>2 tablespoons soy sauce</span></label></li><li><label><input type="checkbox"><span>1 tablespoon oyster sauce</span></label></li><li><label><input type="checkbox"><span>2 cups chicken broth</span></label></li><li><label><input type="checkbox"><span>3 tablespoons cooking oil</span></label></li><li><label><input type="checkbox"><span>Lemon or calamansi (for garnish)</span></label></li></ul>
+    </aside>
+    <div class="panel steps">
+      <h2>Procedure</h2>
+      <ol class="step-list"><li>Soak the bihon noodles in water until soft, then drain.</li><li>Heat oil in a large pan and sauté garlic and onion until fragrant.</li><li>Add the chicken and shrimp. Cook until the shrimp is pink (if using).</li><li>Add the carrot and cabbage, then stir-fry until slightly tender.</li><li>Pour in the chicken broth, soy sauce, and oyster sauce. Mix well.</li><li>Add the soaked bihon noodles and stir until fully cooked and the liquid is absorbed.</li><li>Adjust seasoning if needed.</li><li>Garnish with lemon or calamansi slices.</li><li>Serve hot and enjoy!</li></ol>
     </div>
-</div>
-</div
+  </div>
+</section>
 
-<footer class="footer">
-    <div class="container">
-        <div class="row">
-            <div class="footer-col">
-                <h3>Kitchen Secrets</h3>
-                <ul>
-                <li><a href="#">Home </a></li>
-                <li><a href="#">About us</a></li>
-                <li><a href="#">Contact us</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Get Help</h4>
-                <ul>
-                <li><a href="#">KitchenSecrets@gmail.com</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Contact Address</h4>
-                <ul>
-                <li><a href="#">123-456 Araneta Street, Bacolod City</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Follow us</h4>
-                <div class="social-link">
-                    <a href="#"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                </div>
-            </div>
-        </div>
-        <p>&copy; 2024 Kitchen Secrets. All rights reserved.</p>
+<section class="section section-tint no-print">
+  <div class="container">
+    <div class="section-head row-between">
+      <h2>More Filipino recipes</h2>
+      <a class="btn btn-ghost" href="../Filipino.html">View all Filipino <i class="fa-solid fa-arrow-right"></i></a>
     </div>
+    <div class="grid grid-3"><a class="recipe-card" href="../recipe/giniling.html" data-cuisine="Filipino" data-search="pork giniling pork giniling a ground pork stew with vegetables, often served with rice. filipino">
+  <div class="thumb"><img src="../images/giniling.jpg" alt="Pork Giniling" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Pork Giniling</h3>
+    <p>A ground pork stew with vegetables, often served with rice.</p>
+  </div>
+</a><a class="recipe-card" href="../recipe/adobo.html" data-cuisine="Filipino" data-search="chicken adobo chicken adobo a classic filipino dish made with soy sauce, vinegar, garlic, and spices. filipino">
+  <div class="thumb"><img src="../images/chicken-adobo.jpg" alt="Chicken Adobo" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Chicken Adobo</h3>
+    <p>A classic Filipino dish made with soy sauce, vinegar, garlic, and spices.</p>
+  </div>
+</a><a class="recipe-card" href="../recipe/bulalo.html" data-cuisine="Filipino" data-search="beef bulalo beef bulalo a hearty beef bone marrow soup, often served with vegetables and potatoes. filipino">
+  <div class="thumb"><img src="../images/bulalo.jpg" alt="Beef Bulalo" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Beef Bulalo</h3>
+    <p>A hearty beef bone marrow soup, often served with vegetables and potatoes.</p>
+  </div>
+</a></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="../index.html">Kitchen Secrets</a>
+      <p class="muted">Cook smart, taste great.</p>
+      <div class="socials">
+        <a href="https://www.facebook.com/share/3Vi8GuPYWoBFoZxi/?mibextid=LQQJ4d" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/ksformula?igsh=MWNzeW1mYTNoZnBkaA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Cuisines</h4>
+      <ul><li><a href="../Filipino.html">Filipino</a></li><li><a href="../Korean.html">Korean</a></li><li><a href="../Japanese.html">Japanese</a></li><li><a href="../Chinese.html">Chinese</a></li><li><a href="../Italian.html">Italian</a></li><li><a href="../Spanish.html">Spanish</a></li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../recipes.html">All recipes</a></li>
+        <li><a href="../index.html#about">About us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:KitchenSecrets@gmail.com"><i class="fa-regular fa-envelope"></i> KitchenSecrets@gmail.com</a></li>
+        <li><span><i class="fa-solid fa-location-dot"></i> 123-456 Araneta Street, Bacolod City</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">&copy; 2026 Kitchen Secrets. All rights reserved.</div>
 </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
 </body>
 </html>

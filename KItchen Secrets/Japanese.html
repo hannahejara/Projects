@@ -1,247 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Japanese Cuisine</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/global.css">
-    
-    <style>
-        /* Custom styles */
-        .navbar, footer {
-            background-color: #343a40;
-        }
-        .navbar-brand, .nav-link, footer p {
-            color: #fff !important;
-        }
-        .recipe-header {
-            text-align: center;
-            background-color: #a4d4ae;
-            color: #333;
-            padding: 60px 0;
-        }
-        .ingredients, .procedure {
-            margin: 30px 0;
-            background-color: #eef5eb;
-            padding: 20px;
-            border-radius: 8px;
-        }
-        .ingredients h3, .procedure h3 {
-            font-size: 1.5rem;
-            color: #333;
-        }
-    
-        .footer-links, .social-icons {
-            color: #ffffff !important;
-            text-decoration: none;
-        }
-        .footer-links li {
-            list-style: none;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Japanese Recipes | Kitchen Secrets</title>
+  <meta name="description" content="Experience the harmony of taste, tradition, and artistry with authentic Japanese recipes that bring the essence of Japan to your table.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
 <body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">Kitchen Secrets</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><i class="fa-solid fa-bars"></i></button>
+    <div class="nav-menu" id="nav-menu">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#cuisines" aria-current="page">Cuisines</a></li>
+        <li><a href="recipes.html">All recipes</a></li>
+        <li><a href="index.html#about">About</a></li>
+      </ul>
+      <form class="nav-search" action="recipes.html" role="search">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" name="q" placeholder="Search recipes" aria-label="Search recipes">
+      </form>
+    </div>
+  </div>
+</header>
 
-    <nav class="navbar navbar-expand-lg navbar-dark">
-        <div class="container">
-            <a class="navbar-brand" href="#">Kitchen Secrets</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="homepage.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">About us</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Contact us</a>
-                    </li>
-                </ul>
-                <!-- Search Box -->
-                <form class="d-flex" role="search">
-                    <input class="form-control me-2" type="search" placeholder="Search recipes" aria-label="Search">
-                    <button class="btn btn-outline-light" type="submit">Search</button>
-                </form>
-            </div>
-        </div>
-    </nav>
+<main>
+<section class="page-hero" style="--hero-img: url('images/japanese.jpg')">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <a href="index.html#cuisines">Cuisines</a> <span>/</span> Japanese</nav>
+    <h1>Immerse Yourself in the Art of <em>Japanese Cuisine</em></h1>
+    <p class="lead">Experience the harmony of taste, tradition, and artistry with authentic Japanese recipes that bring the essence of Japan to your table.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Popular Japanese recipes</h2>
+      <p class="muted">9 recipes, each one packed with authentic flavor.</p>
+    </div>
+    <div class="grid grid-3"><a class="recipe-card" href="recipe/sushi.html" data-cuisine="Japanese" data-search="sushi sushi a traditional japanese dish consisting of vinegared rice, seafood, and various other ingredients. japanese">
+  <div class="thumb"><img src="images/sushi.jpg" alt="Sushi" loading="lazy"></div>
+  <div class="recipe-card-body">
     
-<section class="carousel-section">
-    <div id="recipeCarousel" class="carousel slide" data-ride="carousel">
-        <div class="carousel-inner">
-            <div class="carousel-item active">
-                <img src="images/sushi.jpg" class="d-block w-100" alt="Chicken Adobo">
-            </div>
-            <div class="carousel-item">
-                <img src="images/takoyaki.jpg" class="d-block w-100" alt="Beef Bulalo">
-            </div>
-            <div class="carousel-item">
-                <img src="images/udon.jpg" class="d-block w-100" alt="Lumpiang Shanghai">
-            </div>
-        </div>
-
-        <a class="carousel-control-prev" href="#recipeCarousel" role="button" data-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="sr-only">Previous</span>
-        </a>
-        <a class="carousel-control-next" href="#recipeCarousel" role="button" data-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="sr-only">Next</span>
-        </a>
-    </div>
+    <h3>Sushi</h3>
+    <p>A traditional Japanese dish consisting of vinegared rice, seafood, and various other ingredients.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/ramen.html" data-cuisine="Japanese" data-search="miso ramen miso ramen a flavorful ramen dish made with miso-based broth, topped with noodles, vegetables, and meat. japanese">
+  <div class="thumb"><img src="images/ramen.jpg" alt="Miso Ramen" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Miso Ramen</h3>
+    <p>A flavorful ramen dish made with miso-based broth, topped with noodles, vegetables, and meat.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/tonkatsu.html" data-cuisine="Japanese" data-search="tonkatsu tonkatsu a breaded and deep-fried pork cutlet, often served with shredded cabbage and tonkatsu sauce. japanese">
+  <div class="thumb"><img src="images/tonkatsu.jpg" alt="Tonkatsu" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Tonkatsu</h3>
+    <p>A breaded and deep-fried pork cutlet, often served with shredded cabbage and tonkatsu sauce.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/takoyaki.html" data-cuisine="Japanese" data-search="takoyaki takoyaki a popular street food made from a diced octopus, topped with takoyaki sauce and bonito flakes. japanese">
+  <div class="thumb"><img src="images/takoyaki.jpg" alt="Takoyaki" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Takoyaki</h3>
+    <p>A popular street food made from a diced octopus, topped with takoyaki sauce and bonito flakes.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/soba.html" data-cuisine="Japanese" data-search="soba soba buckwheat noodles served hot or cold, often accompanied by dipping sauce or in soups. japanese">
+  <div class="thumb"><img src="images/soba.jpg" alt="Soba" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Soba</h3>
+    <p>Buckwheat noodles served hot or cold, often accompanied by dipping sauce or in soups.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/udon.html" data-cuisine="Japanese" data-search="udon udon thick and chewy wheat noodles served in a broth with various toppings like tempura or green onions. japanese">
+  <div class="thumb"><img src="images/udon.jpg" alt="Udon" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Udon</h3>
+    <p>Thick and chewy wheat noodles served in a broth with various toppings like tempura or green onions.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/gyoza.html" data-cuisine="Japanese" data-search="gyoza gyoza japanese dumplings filled with ground meat and vegetables, typically served steamed or pan-fried. japanese">
+  <div class="thumb"><img src="images/gyoza.jpg" alt="Gyoza" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Gyoza</h3>
+    <p>Japanese dumplings filled with ground meat and vegetables, typically served steamed or pan-fried.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/shabu-shabu.html" data-cuisine="Japanese" data-search="shabu-shabu shabu-shabu a hot pot dish where thinly sliced beef and vegetables are cooked in a boiling pot of broth. japanese">
+  <div class="thumb"><img src="images/shabu-shabu.jpg" alt="Shabu-Shabu" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Shabu-Shabu</h3>
+    <p>A hot pot dish where thinly sliced beef and vegetables are cooked in a boiling pot of broth.</p>
+  </div>
+</a><a class="recipe-card" href="recipe/onigiri.html" data-cuisine="Japanese" data-search="onigiri onigiri rice balls typically filled with pickled plum, salted salmon, or other ingredients, wrapped in nori. japanese">
+  <div class="thumb"><img src="images/onigiri.jpg" alt="Onigiri" loading="lazy"></div>
+  <div class="recipe-card-body">
+    
+    <h3>Onigiri</h3>
+    <p>Rice balls typically filled with pickled plum, salted salmon, or other ingredients, wrapped in nori.</p>
+  </div>
+</a></div>
+  </div>
 </section>
 
-<section class="hero text-left">
-    <div class="container">
-        <h1>Immerse Yourself in the Art of <span class="highlight">Japanese Cuisine</span></h1>
-        <p>Experience the harmony of taste, tradition, and artistry with authentic Japanese recipes that bring the essence of Japan to your table.</p>
-    </div>
+<section class="section section-tint">
+  <div class="container center">
+    <h2>Explore other cuisines</h2>
+    <div class="chips"><a class="chip" href="Filipino.html">Filipino</a><a class="chip" href="Korean.html">Korean</a><a class="chip" href="Chinese.html">Chinese</a><a class="chip" href="Italian.html">Italian</a><a class="chip" href="Spanish.html">Spanish</a></div>
+  </div>
 </section>
-
-
-<section class="cuisine-section text-center">
-    <div class="container">
-        <h2>Popular Japanese Recipes</h2>
-        <p>Explore the rich and diverse flavors of Japanese cuisine, featuring iconic dishes that highlight simplicity, freshness, and harmony of taste.</p>
-        <div class="row">
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/sushi.jpg" class="card-img-top rounded-circle" alt="Sushi">
-                    <div class="card-body">
-                        <h5 class="card-title">Sushi</h5>
-                        <p class="card-text">A traditional Japanese dish consisting of vinegared rice, seafood, and various other ingredients.</p>
-                        <a href="recipe/sushi.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/ramen.jpg" class="card-img-top rounded-circle" alt="Miso Ramen">
-                    <div class="card-body">
-                        <h5 class="card-title">Miso Ramen</h5>
-                        <p class="card-text">A flavorful ramen dish made with miso-based broth, topped with noodles, vegetables, and meat.</p>
-                        <a href="recipe/ramen.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/tonkatsu.jpg" class="card-img-top rounded-circle" alt="Tonkatsu">
-                    <div class="card-body">
-                        <h5 class="card-title">Tonkatsu</h5>
-                        <p class="card-text">A breaded and deep-fried pork cutlet, often served with shredded cabbage and tonkatsu sauce.</p>
-                        <a href="recipe/tonkatsu.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/takoyaki.jpg" class="card-img-top rounded-circle" alt="Takoyaki">
-                    <div class="card-body">
-                        <h5 class="card-title">Takoyaki</h5>
-                        <p class="card-text">A popular street food made from a diced octopus, topped with takoyaki sauce and bonito flakes.</p>
-                        <a href="recipe/takoyaki.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/soba.jpg" class="card-img-top rounded-circle" alt="Soba">
-                    <div class="card-body">
-                        <h5 class="card-title">Soba</h5>
-                        <p class="card-text">Buckwheat noodles served hot or cold, often accompanied by dipping sauce or in soups.</p>
-                        <a href="recipe/soba.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/udon.jpg" class="card-img-top rounded-circle" alt="Udon">
-                    <div class="card-body">
-                        <h5 class="card-title">Udon</h5>
-                        <p class="card-text">Thick and chewy wheat noodles served in a broth with various toppings like tempura or green onions.</p>
-                        <a href="recipe/udon.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/gyoza.jpg" class="card-img-top rounded-circle" alt="Gyoza">
-                    <div class="card-body">
-                        <h5 class="card-title">Gyoza</h5>
-                        <p class="card-text">Japanese dumplings filled with ground meat and vegetables, typically served steamed or pan-fried.</p>
-                        <a href="recipe/gyoza.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/shabu-shabu.jpg" class="card-img-top rounded-circle" alt="Shabu-Shabu">
-                    <div class="card-body">
-                        <h5 class="card-title">Shabu-Shabu</h5>
-                        <p class="card-text">A hot pot dish where thinly sliced beef and vegetables are cooked in a boiling pot of broth.</p>
-                        <a href="recipe/shabu-shabu.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card text-center">
-                    <img src="images/onigiri.jpg" class="card-img-top rounded-circle" alt="Onigiri">
-                    <div class="card-body">
-                        <h5 class="card-title">Onigiri</h5>
-                        <p class="card-text">Rice balls typically filled with pickled plum, salted salmon, or other ingredients, wrapped in nori.</p>
-                        <a href="recipe/onigiri.html" class="btn btn-outline-success">View Recipe</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html">Kitchen Secrets</a>
+      <p class="muted">Cook smart, taste great.</p>
+      <div class="socials">
+        <a href="https://www.facebook.com/share/3Vi8GuPYWoBFoZxi/?mibextid=LQQJ4d" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/ksformula?igsh=MWNzeW1mYTNoZnBkaA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
     </div>
-</section>
-
-
-<footer class="footer">
-    <div class="container">
-        <div class="row">
-            <div class="footer-col">
-                <h3>Kitchen Secrets</h3>
-                <ul>
-                <li><a href="#">Home </a></li>
-                <li><a href="#">About us</a></li>
-                <li><a href="#">Contact us</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Get Help</h4>
-                <ul>
-                <li><a href="#">KitchenSecrets@gmail.com</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Contact Address</h4>
-                <ul>
-                <li><a href="#">123-456 Araneta Street, Bacolod City</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Follow us</h4>
-                <div class="social-link">
-                    <a href="https://www.facebook.com/share/3Vi8GuPYWoBFoZxi/?mibextid=LQQJ4d" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                    <a href="https://www.instagram.com/ksformula?igsh=MWNzeW1mYTNoZnBkaA%3D%3D&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                </div>
-            </div>
-        </div>
-        <p class="text-dark">&copy; 2024 Kitchen Secrets. All rights reserved.</p>
+    <div>
+      <h4>Cuisines</h4>
+      <ul><li><a href="Filipino.html">Filipino</a></li><li><a href="Korean.html">Korean</a></li><li><a href="Japanese.html">Japanese</a></li><li><a href="Chinese.html">Chinese</a></li><li><a href="Italian.html">Italian</a></li><li><a href="Spanish.html">Spanish</a></li></ul>
     </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">All recipes</a></li>
+        <li><a href="index.html#about">About us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:KitchenSecrets@gmail.com"><i class="fa-regular fa-envelope"></i> KitchenSecrets@gmail.com</a></li>
+        <li><span><i class="fa-solid fa-location-dot"></i> 123-456 Araneta Street, Bacolod City</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">&copy; 2026 Kitchen Secrets. All rights reserved.</div>
 </footer>
-
-<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
