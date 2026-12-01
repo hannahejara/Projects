@@ -64,6 +64,9 @@ em { font-style: normal; color: var(--green-700); }
   background: var(--green-100); color: var(--green-700);
   font-size: .78rem; font-weight: 700; letter-spacing: .02em;
 }
+.tag-sweet { background: #fde8ef; color: #a3264f; margin-left: .35rem; }
+.chip-sweet i { color: #c2416b; }
+.chip-sweet.is-active i { color: inherit; }
 .chips { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
 .chip {
   padding: .5rem 1.1rem; border-radius: 999px;
@@ -165,11 +168,11 @@ em { font-style: normal; color: var(--green-700); }
 /* ---------- page hero (cuisine / all recipes) ---------- */
 .page-hero {
   position: relative; color: var(--white); padding: 5rem 0 4rem;
-  background: linear-gradient(90deg, rgba(10, 35, 24, .88), rgba(10, 35, 24, .45)), var(--hero-img) center / cover;
+  background-color: var(--green-900); background-position: center; background-size: cover;
 }
 .page-hero em { color: var(--green-300); }
 .page-hero .lead { color: rgba(255, 255, 255, .85); }
-.page-hero.plain { background: var(--green-50); color: var(--ink); padding: 3.5rem 0 2.5rem; }
+.page-hero.plain { background: var(--green-50); background-image: none; color: var(--ink); padding: 3.5rem 0 2.5rem; }
 .page-hero.plain .lead { color: var(--muted); }
 .crumbs { font-size: .88rem; margin-bottom: 1rem; opacity: .85; }
 .crumbs a { color: inherit; }
@@ -240,6 +243,8 @@ em { font-style: normal; color: var(--green-700); }
   .recipe-body { grid-template-columns: 1fr; }
   .ingredients { position: static; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 1080px) {
   .nav-toggle { display: block; }
   .nav-menu {
     display: none; position: absolute; top: 68px; left: 0; right: 0;

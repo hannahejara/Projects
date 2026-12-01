@@ -31,7 +31,9 @@ if (grid) {
     const words = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
     let shown = 0;
     cards.forEach((card) => {
-      const okCuisine = cuisine === "all" || card.dataset.cuisine === cuisine;
+      const okCuisine =
+        cuisine === "all" ||
+        (cuisine === "dessert" ? card.dataset.type === "dessert" : card.dataset.cuisine === cuisine);
       const okText = words.every((w) => card.dataset.search.includes(w));
       card.hidden = !(okCuisine && okText);
       if (!card.hidden) shown++;
